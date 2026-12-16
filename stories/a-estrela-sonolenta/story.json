@@ -1,0 +1,53 @@
+{
+  "id": "a-estrela-sonolenta",
+  "defaultLanguage": "pt-BR",
+  "cover": "assets/capa.svg",
+  "pages": [
+    { "id": "p1", "image": "assets/pagina-1.svg" },
+    { "id": "p2", "image": "assets/pagina-2.svg" },
+    { "id": "p3", "image": "assets/pagina-3.svg" },
+    { "id": "p4", "image": "assets/pagina-4.svg" }
+  ],
+  "translations": {
+    "pt-BR": {
+      "languageName": "Português",
+      "title": "A Estrela Sonolenta",
+      "author": "Sleepy Tales",
+      "summary": "Lumi é uma estrelinha que tem muito sono para brilhar. Será que a Lua consegue ajudar?",
+      "coverAlt": "Uma estrelinha amarela bocejando no céu escuro",
+      "pages": {
+        "p1": "Lá no alto do céu morava Lumi, uma estrelinha pequena e amarela. Toda noite, as estrelas acendiam seu brilho para iluminar os sonhos das crianças.",
+        "p2": "Mas naquela noite, Lumi bocejou bem alto: “Aaaah… estou com tanto sono que nem consigo brilhar!” E sua luz ficou fraquinha, fraquinha.",
+        "p3": "A Lua, que era muito sábia, chegou pertinho e sussurrou: “Feche os olhos, respire devagar e pense em algo que te deixa feliz.”",
+        "p4": "Lumi pensou nas crianças dormindo tranquilas lá embaixo. E, sem perceber, começou a brilhar suavemente, como uma luz de abajur. Boa noite, Lumi. Boa noite, você também."
+      },
+      "imageAlts": {
+        "p1": "Céu noturno cheio de estrelas, com Lumi no meio",
+        "p2": "Lumi bocejando com o brilho fraco",
+        "p3": "A Lua conversando com Lumi",
+        "p4": "Lumi brilhando suavemente sobre uma casinha"
+      },
+      "end": "Fim"
+    },
+    "en": {
+      "languageName": "English",
+      "title": "The Sleepy Little Star",
+      "author": "Sleepy Tales",
+      "summary": "Lumi is a little star who is too sleepy to shine. Can the Moon help?",
+      "coverAlt": "A little yellow star yawning in the dark sky",
+      "pages": {
+        "p1": "High up in the sky lived Lumi, a small yellow star. Every night, the stars turned on their glow to light up children's dreams.",
+        "p2": "But that night, Lumi yawned very loudly: “Aaaah… I'm so sleepy I can't even shine!” And her light grew dim, so very dim.",
+        "p3": "The Moon, who was very wise, came close and whispered: “Close your eyes, breathe slowly, and think of something that makes you happy.”",
+        "p4": "Lumi thought of the children sleeping peacefully down below. And, without noticing, she began to glow softly, like a little night-light. Good night, Lumi. Good night to you too."
+      },
+      "imageAlts": {
+        "p1": "Night sky full of stars, with Lumi in the middle",
+        "p2": "Lumi yawning with a dim glow",
+        "p3": "The Moon talking to Lumi",
+        "p4": "Lumi glowing softly above a little house"
+      },
+      "end": "The End"
+    }
+  }
+}
