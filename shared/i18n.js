@@ -20,7 +20,10 @@ export const UI_STRINGS = {
     loadError: "Não foi possível carregar a história.",
     ageUnit: "anos",
     ageFrom: "Idade recomendada: a partir de {min} anos",
-    ageRange: "Idade recomendada: de {min} a {max} anos"
+    ageRange: "Idade recomendada: de {min} a {max} anos",
+    filterByAge: "Filtrar por idade",
+    allAges: "Todas",
+    noStoriesForAge: "Ainda não há histórias para essa idade."
   },
   "en": {
     languageName: "English",
@@ -40,7 +43,10 @@ export const UI_STRINGS = {
     loadError: "Could not load the story.",
     ageUnit: "years",
     ageFrom: "Recommended age: {min} and up",
-    ageRange: "Recommended age: {min} to {max} years"
+    ageRange: "Recommended age: {min} to {max} years",
+    filterByAge: "Filter by age",
+    allAges: "All",
+    noStoriesForAge: "No stories for this age yet."
   },
   "es": {
     languageName: "Español",
@@ -60,7 +66,10 @@ export const UI_STRINGS = {
     loadError: "No se pudo cargar el cuento.",
     ageUnit: "años",
     ageFrom: "Edad recomendada: desde {min} años",
-    ageRange: "Edad recomendada: de {min} a {max} años"
+    ageRange: "Edad recomendada: de {min} a {max} años",
+    filterByAge: "Filtrar por edad",
+    allAges: "Todas",
+    noStoriesForAge: "Todavía no hay cuentos para esta edad."
   }
 };
 
