@@ -1,0 +1,79 @@
+{
+  "id": "princesa-duda-e-a-coroa-sumida",
+  "defaultLanguage": "pt-BR",
+  "ageRating": { "min": 2 },
+  "cover": "assets/capa.svg",
+  "pages": [
+    { "id": "p1", "image": "assets/pagina-1.svg" },
+    { "id": "p2", "image": "assets/pagina-2.svg" },
+    { "id": "p3", "image": "assets/pagina-3.svg" },
+    { "id": "p4", "image": "assets/pagina-4.svg" },
+    { "id": "p5", "image": "assets/pagina-5.svg" },
+    { "id": "p6", "image": "assets/pagina-6.svg" },
+    { "id": "p7", "image": "assets/pagina-7.svg" },
+    { "id": "p8", "image": "assets/pagina-8.svg" },
+    { "id": "p9", "image": "assets/pagina-9.svg" }
+  ],
+  "translations": {
+    "pt-BR": {
+      "languageName": "Português",
+      "title": "A Princesa Duda e a Coroa Sumida",
+      "author": "Sleepy Tales",
+      "summary": "A coroa da Duda sumiu! Ela pergunta para o cachorro, para o cavalo e para o passarinho. Quem será que pegou?",
+      "coverAlt": "A Princesa Duda com uma coroa de flores e um coelhinho de coroa",
+      "pages": {
+        "p1": "A Princesa Duda tinha uma coroa dourada, brilhante e muito bonita. Ela usava a coroa todos os dias.",
+        "p2": "Uma manhã, Duda acordou, olhou no espelho e... “Cadê a minha coroa?” A coroa tinha sumido!",
+        "p3": "Duda perguntou para o cachorro do castelo: “Você viu a minha coroa?” “Au, au! Não vi, não.”",
+        "p4": "Perguntou para o cavalo: “Você viu a minha coroa?” “Iiirrrí! Não vi, não.”",
+        "p5": "Perguntou para o passarinho: “Você viu a minha coroa?” “Piu, piu! Eu vi uma coisa brilhando lá no jardim!”",
+        "p6": "Duda correu para o jardim. Ela olhou para um lado, olhou para o outro... e viu uma coisa dourada pulando atrás da moita!",
+        "p7": "Era um coelhinho! E na cabeça dele estava... a coroa da Duda! “Desculpa”, disse o coelhinho, envergonhado. “Eu só queria ser rei por um dia.”",
+        "p8": "Duda riu: “Ha, ha! Tudo bem, coelhinho. Vamos brincar de reis juntos?” Ela fez uma coroa de flores para ela e deixou o coelhinho ficar com a coroa dourada até a hora do lanche.",
+        "p9": "E naquela tarde, o jardim teve uma princesa e um rei coelho, brincando felizes até o sol se pôr."
+      },
+      "imageAlts": {
+        "p1": "A Princesa Duda com sua coroa dourada",
+        "p2": "Duda sem a coroa em frente ao espelho",
+        "p3": "Duda conversando com o cachorro",
+        "p4": "Duda conversando com o cavalo",
+        "p5": "Duda conversando com o passarinho na árvore",
+        "p6": "Algo dourado brilhando atrás da moita",
+        "p7": "Um coelhinho usando a coroa da Duda",
+        "p8": "Duda com coroa de flores e o coelhinho de coroa",
+        "p9": "Duda e o coelhinho brincando ao pôr do sol"
+      },
+      "end": "Fim"
+    },
+    "en": {
+      "languageName": "English",
+      "title": "Princess Duda and the Missing Crown",
+      "author": "Sleepy Tales",
+      "summary": "Duda's crown is gone! She asks the dog, the horse and the little bird. Who could have taken it?",
+      "coverAlt": "Princess Duda with a flower crown and a bunny wearing a crown",
+      "pages": {
+        "p1": "Princess Duda had a golden crown, shiny and very pretty. She wore her crown every single day.",
+        "p2": "One morning, Duda woke up, looked in the mirror and... “Where's my crown?” The crown was gone!",
+        "p3": "Duda asked the castle dog: “Have you seen my crown?” “Woof, woof! No, I haven't.”",
+        "p4": "She asked the horse: “Have you seen my crown?” “Neeeigh! No, I haven't.”",
+        "p5": "She asked the little bird: “Have you seen my crown?” “Tweet, tweet! I saw something shiny over in the garden!”",
+        "p6": "Duda ran to the garden. She looked this way, she looked that way... and saw something golden hopping behind a bush!",
+        "p7": "It was a little bunny! And on his head was... Duda's crown! “Sorry,” said the bunny, a bit shy. “I just wanted to be king for one day.”",
+        "p8": "Duda laughed: “Ha, ha! That's okay, little bunny. Shall we play kings and queens together?” She made a flower crown for herself and let the bunny keep the golden crown until snack time.",
+        "p9": "And that afternoon, the garden had a princess and a bunny king, playing happily until the sun went down."
+      },
+      "imageAlts": {
+        "p1": "Princess Duda with her golden crown",
+        "p2": "Duda without her crown, in front of the mirror",
+        "p3": "Duda talking to the dog",
+        "p4": "Duda talking to the horse",
+        "p5": "Duda talking to the bird in the tree",
+        "p6": "Something golden shining behind a bush",
+        "p7": "A bunny wearing Duda's crown",
+        "p8": "Duda with a flower crown and the bunny with a crown",
+        "p9": "Duda and the bunny playing at sunset"
+      },
+      "end": "The End"
+    }
+  }
+}
