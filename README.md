@@ -1,1 +1,71 @@
-# sleepy-tales
+# Sleepy Tales
+
+Histórias infantis publicadas com GitHub Pages, com troca de idioma por botão.
+
+## Estrutura
+
+```
+index.html                  → página inicial (lista as histórias)
+shared/
+  i18n.js                   → textos da interface (botões etc.) e escolha de idioma
+  reader.js                 → leitor usado por todas as histórias
+  home.js                   → lógica da página inicial
+  style.css                 → visual comum
+stories/
+  index.json                → lista das pastas de histórias exibidas na página inicial
+  a-estrela-sonolenta/      → uma pasta por história
+    index.html              → página da história (só carrega o leitor)
+    story.json              → enredo e traduções
+    assets/                 → imagens da história
+```
+
+## Como funciona o `story.json`
+
+As páginas (e suas imagens) são definidas uma vez só; o texto de cada idioma fica em `translations`, ligado às páginas pelo `id`:
+
+```json
+{
+  "defaultLanguage": "pt-BR",
+  "cover": "assets/capa.svg",
+  "pages": [{ "id": "p1", "image": "assets/pagina-1.svg" }],
+  "translations": {
+    "pt-BR": { "languageName": "Português", "title": "...", "pages": { "p1": "Texto..." } },
+    "en":    { "languageName": "English",   "title": "...", "pages": { "p1": "Text..." } }
+  }
+}
+```
+
+Campos opcionais por idioma: `author`, `summary`, `coverAlt`, `imageAlts` (descrição das imagens para leitores de tela) e `end` (texto da tela final).
+
+## Traduzir uma história
+
+1. Abra o `story.json` da história.
+2. Copie o bloco de `translations["pt-BR"]` e cole com o código do novo idioma (ex.: `"es"`).
+3. Troque `languageName` (ex.: `"Español"`) e traduza os textos.
+
+O botão do novo idioma aparece sozinho na tela. Página sem tradução mostra o texto do idioma padrão.
+Se o idioma também não existir na interface (botões "Próxima", "Anterior"...), adicione-o em `UI_STRINGS`, no arquivo `shared/i18n.js`.
+
+## Adicionar uma nova história
+
+1. Copie a pasta `stories/a-estrela-sonolenta` com outro nome (ex.: `stories/o-urso-dorminhoco`).
+2. Troque as imagens em `assets/` e edite o `story.json`.
+3. Adicione o nome da pasta em `stories/index.json`.
+
+## Idioma escolhido
+
+A ordem é: parâmetro `?lang=` na URL → última escolha (salva no navegador) → idioma do navegador → idioma padrão da história.
+Assim dá para compartilhar o link já no idioma certo, por exemplo `.../stories/a-estrela-sonolenta/?lang=en`.
+
+## Testar localmente
+
+As páginas carregam JSON com `fetch`, que não funciona abrindo o arquivo direto (`file://`). Rode um servidor simples:
+
+```bash
+python3 -m http.server 8000
+# abra http://localhost:8000
+```
+
+## Publicar
+
+Em **Settings → Pages**, escolha *Deploy from a branch*, branch `main`, pasta `/ (root)`.
