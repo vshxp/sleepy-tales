@@ -8,6 +8,7 @@ Histórias infantis publicadas com GitHub Pages, com troca de idioma por botão.
 index.html                  → página inicial (lista as histórias)
 shared/
   i18n.js                   → textos da interface (botões etc.) e escolha de idioma
+  age-badge.js              → selo de idade recomendada
   reader.js                 → leitor usado por todas as histórias
   home.js                   → lógica da página inicial
   style.css                 → visual comum
@@ -36,6 +37,17 @@ As páginas (e suas imagens) são definidas uma vez só; o texto de cada idioma 
 ```
 
 Campos opcionais por idioma: `author`, `summary`, `coverAlt`, `imageAlts` (descrição das imagens para leitores de tela) e `end` (texto da tela final).
+
+## Selo de idade recomendada
+
+Cada história pode indicar a idade recomendada em `ageRating`, no `story.json`:
+
+```json
+"ageRating": { "min": 3, "max": 6 }   // selo "3–6 anos"
+"ageRating": { "min": 4 }             // selo "4+ anos"
+```
+
+O selo aparece no canto da capa (na página inicial e na história), com a frase completa abaixo do resumo, traduzido no idioma escolhido. A cor muda pela idade mínima: verde (0–2), azul-claro (3–5), azul (6–8) e roxo (9+). Sem `ageRating`, nenhum selo é exibido.
 
 ## Traduzir uma história
 

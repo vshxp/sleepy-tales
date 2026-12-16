@@ -1,6 +1,7 @@
 // Leitor de histórias. Cada pasta de história tem um index.html que chama
 // startReader("story.json"). Todo o texto da história vem do JSON.
 import { t, pickLanguage, saveLanguage, renderLanguageSwitcher } from "./i18n.js";
+import { ageBadge, ageLabel } from "./age-badge.js";
 
 export async function startReader(storyUrl = "story.json") {
   const app = document.getElementById("app");
@@ -56,10 +57,14 @@ export async function startReader(storyUrl = "story.json") {
     let body;
     if (state.index === 0) {
       body = `
-        <figure class="illustration"><img src="${story.cover}" alt="${esc(s.coverAlt || s.title)}"></figure>
+        <figure class="illustration cover-figure">
+          <img src="${story.cover}" alt="${esc(s.coverAlt || s.title)}">
+          ${ageBadge(story.ageRating, state.lang)}
+        </figure>
         <h1 class="story-title">${esc(s.title)}</h1>
         ${s.author ? `<p class="author">${ui("by")} ${esc(s.author)}</p>` : ""}
         ${s.summary ? `<p class="summary">${esc(s.summary)}</p>` : ""}
+        ${story.ageRating ? `<p class="age-text">${ageLabel(story.ageRating, state.lang)}</p>` : ""}
         <div class="nav"><button class="btn primary" data-go="1">${ui("start")} →</button></div>`;
     } else if (state.index > total) {
       body = `

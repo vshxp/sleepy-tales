@@ -17,7 +17,10 @@ export const UI_STRINGS = {
     page: "Página {current} de {total}",
     theEnd: "Fim",
     language: "Idioma",
-    loadError: "Não foi possível carregar a história."
+    loadError: "Não foi possível carregar a história.",
+    ageUnit: "anos",
+    ageFrom: "Idade recomendada: a partir de {min} anos",
+    ageRange: "Idade recomendada: de {min} a {max} anos"
   },
   "en": {
     languageName: "English",
@@ -34,7 +37,10 @@ export const UI_STRINGS = {
     page: "Page {current} of {total}",
     theEnd: "The End",
     language: "Language",
-    loadError: "Could not load the story."
+    loadError: "Could not load the story.",
+    ageUnit: "years",
+    ageFrom: "Recommended age: {min} and up",
+    ageRange: "Recommended age: {min} to {max} years"
   },
   "es": {
     languageName: "Español",
@@ -51,7 +57,10 @@ export const UI_STRINGS = {
     page: "Página {current} de {total}",
     theEnd: "Fin",
     language: "Idioma",
-    loadError: "No se pudo cargar el cuento."
+    loadError: "No se pudo cargar el cuento.",
+    ageUnit: "años",
+    ageFrom: "Edad recomendada: desde {min} años",
+    ageRange: "Edad recomendada: de {min} a {max} años"
   }
 };
 

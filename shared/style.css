@@ -129,3 +129,35 @@ body {
   .page { padding: 1rem; }
   .page-text { font-size: 1.2rem; }
 }
+
+/* Selo de idade recomendada */
+.age-badge {
+  --size: 64px;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: var(--size);
+  height: var(--size);
+  border-radius: 50%;
+  background: var(--age-color);
+  color: #fff;
+  border: 3px solid #fff;
+  box-shadow: 0 0 0 3px var(--age-color), 0 4px 10px rgba(0, 0, 0, .35);
+  line-height: 1;
+  font-weight: 800;
+  text-align: center;
+  flex-shrink: 0;
+}
+.age-badge__value { font-size: calc(var(--size) * .32); letter-spacing: -.02em; }
+.age-badge__unit { font-size: calc(var(--size) * .16); font-weight: 700; margin-top: 2px; text-transform: uppercase; }
+.age-badge--sm { --size: 50px; border-width: 2px; box-shadow: 0 0 0 2px var(--age-color), 0 3px 8px rgba(0, 0, 0, .35); }
+
+.card { position: relative; }
+.card .age-badge { position: absolute; top: 10px; right: 10px; }
+.cover-meta { display: flex; justify-content: center; margin-top: 1rem; }
+.age-text { color: var(--muted); font-size: .9rem; margin: .5rem 0 0; }
+.cover-figure { position: relative; }
+.cover-figure .age-badge { position: absolute; top: 14px; right: 14px; }
+.cover-figure { display: inline-block; max-width: 100%; }
+.cover-figure img { width: auto; height: auto; max-width: 100%; display: block; }

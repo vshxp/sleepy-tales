@@ -1,5 +1,6 @@
 // Página inicial: lista as histórias de stories/index.json.
 import { UI_STRINGS, t, pickLanguage, saveLanguage, renderLanguageSwitcher } from "./i18n.js";
+import { ageBadge } from "./age-badge.js";
 
 const app = document.getElementById("app");
 const uiLanguages = Object.keys(UI_STRINGS);
@@ -27,6 +28,7 @@ function render() {
     return `
       <a class="card" href="${base}index.html?lang=${storyLang}">
         <img src="${base}${data.cover}" alt="">
+        ${ageBadge(data.ageRating, lang, { size: "sm" })}
         <div class="card-body">
           <h2>${s.title}</h2>
           ${s.summary ? `<p>${s.summary}</p>` : ""}
