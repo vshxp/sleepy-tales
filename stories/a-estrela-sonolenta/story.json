@@ -1,6 +1,7 @@
 {
   "id": "a-estrela-sonolenta",
   "defaultLanguage": "pt-BR",
+  "ageRating": { "min": 3, "max": 6 },
   "cover": "assets/capa.svg",
   "pages": [
     { "id": "p1", "image": "assets/pagina-1.svg" },
