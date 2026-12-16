@@ -1,0 +1,79 @@
+{
+  "id": "princesa-lia-e-o-dragaozinho",
+  "defaultLanguage": "pt-BR",
+  "ageRating": { "min": 2 },
+  "cover": "assets/capa.svg",
+  "pages": [
+    { "id": "p1", "image": "assets/pagina-1.svg" },
+    { "id": "p2", "image": "assets/pagina-2.svg" },
+    { "id": "p3", "image": "assets/pagina-3.svg" },
+    { "id": "p4", "image": "assets/pagina-4.svg" },
+    { "id": "p5", "image": "assets/pagina-5.svg" },
+    { "id": "p6", "image": "assets/pagina-6.svg" },
+    { "id": "p7", "image": "assets/pagina-7.svg" },
+    { "id": "p8", "image": "assets/pagina-8.svg" },
+    { "id": "p9", "image": "assets/pagina-9.svg" }
+  ],
+  "translations": {
+    "pt-BR": {
+      "languageName": "Português",
+      "title": "A Princesa Lia e o Dragãozinho",
+      "author": "Sleepy Tales",
+      "summary": "Um dragãozinho verde está com soluço, e cada soluço vira uma bolha! Será que a Lia consegue ajudar?",
+      "coverAlt": "A Princesa Lia acenando ao lado de um dragãozinho verde, em frente ao castelo",
+      "pages": {
+        "p1": "Era uma vez um castelo bem grande, lá no alto do morro. No castelo morava a Princesa Lia. Lia gostava de correr, de pular e de rir bem alto: “Ha, ha, ha!”",
+        "p2": "Um dia, Lia ouviu um barulho estranho no jardim: “Hic! Hic! Hic!” Quem será que está fazendo esse barulho?",
+        "p3": "Atrás de uma moita estava um dragãozinho verde. Ele era pequeno, redondo e estava com soluço. “Hic!” E a cada soluço saía uma bolha!",
+        "p4": "“Oi, dragãozinho! Eu sou a Lia. Qual é o seu nome?” “Eu sou o Fumaça. Hic!” Pop! Lá se foi mais uma bolha pelo ar.",
+        "p5": "Lia teve uma ideia: “Vamos beber água!” Fumaça bebeu um golinho: glub, glub, glub... “Hic!” Ainda estava com soluço.",
+        "p6": "“Vamos pular!” Lia e Fumaça pularam bem alto: pula, pula, pula! “Hic!” E o soluço continuava.",
+        "p7": "Então Lia chegou bem pertinho, levantou os braços e disse: “BU!” Fumaça levou um sustinho e deu um pulo!",
+        "p8": "Silêncio... Nenhum “hic”. O soluço tinha ido embora! “Obrigado, Lia!”, disse Fumaça, com um sorriso enorme.",
+        "p9": "Desde aquele dia, Lia e Fumaça são melhores amigos e brincam no jardim do castelo todos os dias. E, às vezes, quando Fumaça ri muito... ainda sai uma bolhinha. Pop!"
+      },
+      "imageAlts": {
+        "p1": "A Princesa Lia feliz em frente ao castelo",
+        "p2": "Lia ouvindo um barulho atrás de uma moita",
+        "p3": "Um dragãozinho verde soltando bolhas",
+        "p4": "Lia dando oi para o dragãozinho",
+        "p5": "Lia e o dragãozinho perto de uma fonte",
+        "p6": "Lia e o dragãozinho pulando",
+        "p7": "Lia fazendo BU para o dragãozinho",
+        "p8": "Lia e o dragãozinho felizes, com corações",
+        "p9": "Lia e o dragãozinho ao pôr do sol"
+      },
+      "end": "Fim"
+    },
+    "en": {
+      "languageName": "English",
+      "title": "Princess Lia and the Little Dragon",
+      "author": "Sleepy Tales",
+      "summary": "A little green dragon has the hiccups, and every hiccup makes a bubble! Can Lia help?",
+      "coverAlt": "Princess Lia waving next to a little green dragon in front of the castle",
+      "pages": {
+        "p1": "Once upon a time, there was a very big castle high up on a hill. Princess Lia lived in the castle. Lia loved to run, to jump, and to laugh out loud: “Ha, ha, ha!”",
+        "p2": "One day, Lia heard a funny noise in the garden: “Hic! Hic! Hic!” Who could be making that noise?",
+        "p3": "Behind a bush there was a little green dragon. He was small and round, and he had the hiccups. “Hic!” And every hiccup made a bubble!",
+        "p4": "“Hi, little dragon! I'm Lia. What's your name?” “I'm Smokey. Hic!” Pop! Off went another bubble into the air.",
+        "p5": "Lia had an idea: “Let's drink some water!” Smokey took a little sip: glug, glug, glug... “Hic!” He still had the hiccups.",
+        "p6": "“Let's jump!” Lia and Smokey jumped up high: jump, jump, jump! “Hic!” And the hiccups kept going.",
+        "p7": "So Lia came up really close, raised her arms and said: “BOO!” Smokey got a little fright and jumped!",
+        "p8": "Silence... No “hic”. The hiccups were gone! “Thank you, Lia!” said Smokey, with a great big smile.",
+        "p9": "Ever since that day, Lia and Smokey have been best friends, and they play in the castle garden every day. And sometimes, when Smokey laughs a lot... a little bubble still comes out. Pop!"
+      },
+      "imageAlts": {
+        "p1": "Princess Lia, happy, in front of the castle",
+        "p2": "Lia hearing a noise behind a bush",
+        "p3": "A little green dragon blowing bubbles",
+        "p4": "Lia saying hi to the little dragon",
+        "p5": "Lia and the little dragon by a fountain",
+        "p6": "Lia and the little dragon jumping",
+        "p7": "Lia saying BOO to the little dragon",
+        "p8": "Lia and the little dragon, happy, with hearts",
+        "p9": "Lia and the little dragon at sunset"
+      },
+      "end": "The End"
+    }
+  }
+}

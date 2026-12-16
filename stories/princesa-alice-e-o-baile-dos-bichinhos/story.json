@@ -1,0 +1,79 @@
+{
+  "id": "princesa-alice-e-o-baile-dos-bichinhos",
+  "defaultLanguage": "pt-BR",
+  "ageRating": { "min": 2 },
+  "cover": "assets/capa.svg",
+  "pages": [
+    { "id": "p1", "image": "assets/pagina-1.svg" },
+    { "id": "p2", "image": "assets/pagina-2.svg" },
+    { "id": "p3", "image": "assets/pagina-3.svg" },
+    { "id": "p4", "image": "assets/pagina-4.svg" },
+    { "id": "p5", "image": "assets/pagina-5.svg" },
+    { "id": "p6", "image": "assets/pagina-6.svg" },
+    { "id": "p7", "image": "assets/pagina-7.svg" },
+    { "id": "p8", "image": "assets/pagina-8.svg" },
+    { "id": "p9", "image": "assets/pagina-9.svg" }
+  ],
+  "translations": {
+    "pt-BR": {
+      "languageName": "Português",
+      "title": "A Princesa Alice e o Baile dos Bichinhos",
+      "author": "Sleepy Tales",
+      "summary": "Choveu e os convidados não vieram ao baile. Mas quem bate na porta? Um sapo, um coelho, um pato e um ratinho!",
+      "coverAlt": "A Princesa Alice dançando com os bichinhos",
+      "pages": {
+        "p1": "No castelo ia ter um baile! A Princesa Alice estava muito animada. Ela colocou o seu vestido vermelho, que gira, gira, gira.",
+        "p2": "Mas começou uma chuva bem forte, e os convidados não puderam vir. O salão ficou vazio. “Ah, que pena...”, disse Alice.",
+        "p3": "Então alguém bateu na porta: toc, toc, toc! Era um sapo, todo molhado. “Posso entrar? Está chovendo muito!” “Claro!”, disse Alice.",
+        "p4": "Toc, toc, toc! Era um coelho. Toc, toc, toc! Era um pato. Toc, toc! Era um ratinho bem pequenininho. “Entrem, entrem!”",
+        "p5": "Alice teve uma ideia: “Vamos fazer o baile dos bichinhos!” E a música começou: lá, lá, lá!",
+        "p6": "O sapo dançou pulando: hop, hop! E o coelho dançou balançando as orelhas: balança, balança.",
+        "p7": "O pato dançou rebolando: quá, quá! E o ratinho dançou rodando, rodando, até ficar tontinho.",
+        "p8": "E a Alice? A Alice girou, girou com o seu vestido vermelho, e todos bateram palmas: clap, clap, clap!",
+        "p9": "Quando a chuva parou, os bichinhos voltaram para casa, cansados e felizes. “Foi o melhor baile de todos!”, disse Alice. Boa noite, bichinhos!"
+      },
+      "imageAlts": {
+        "p1": "Alice girando com o vestido vermelho",
+        "p2": "Alice triste no salão vazio com chuva na janela",
+        "p3": "Um sapo molhado na porta do castelo",
+        "p4": "O coelho, o pato e o ratinho chegando",
+        "p5": "Alice começando o baile com música",
+        "p6": "O sapo pulando e o coelho dançando",
+        "p7": "O pato rebolando e o ratinho rodando",
+        "p8": "Alice girando e os bichinhos aplaudindo",
+        "p9": "Alice dando tchau para os bichinhos à noite"
+      },
+      "end": "Fim"
+    },
+    "en": {
+      "languageName": "English",
+      "title": "Princess Alice and the Animal Ball",
+      "author": "Sleepy Tales",
+      "summary": "It rained and the guests couldn't come to the ball. But who's knocking at the door? A frog, a bunny, a duck and a little mouse!",
+      "coverAlt": "Princess Alice dancing with the animals",
+      "pages": {
+        "p1": "There was going to be a ball at the castle! Princess Alice was so excited. She put on her red dress, the one that twirls, twirls, twirls.",
+        "p2": "But a big storm started, and the guests couldn't come. The hall was empty. “Oh, what a shame...” said Alice.",
+        "p3": "Then someone knocked on the door: knock, knock, knock! It was a frog, all wet. “May I come in? It's raining so hard!” “Of course!” said Alice.",
+        "p4": "Knock, knock, knock! It was a bunny. Knock, knock, knock! It was a duck. Knock, knock! It was a teeny tiny mouse. “Come in, come in!”",
+        "p5": "Alice had an idea: “Let's have an animal ball!” And the music began: la, la, la!",
+        "p6": "The frog danced by hopping: hop, hop! And the bunny danced by wiggling his ears: wiggle, wiggle.",
+        "p7": "The duck danced by waddling: quack, quack! And the little mouse danced by spinning around and around, until he was all dizzy.",
+        "p8": "And Alice? Alice twirled and twirled in her red dress, and everybody clapped: clap, clap, clap!",
+        "p9": "When the rain stopped, the animals went home, tired and happy. “That was the best ball ever!” said Alice. Good night, little animals!"
+      },
+      "imageAlts": {
+        "p1": "Alice twirling in her red dress",
+        "p2": "Alice, sad, in the empty hall with rain at the window",
+        "p3": "A wet frog at the castle door",
+        "p4": "The bunny, the duck and the mouse arriving",
+        "p5": "Alice starting the ball with music",
+        "p6": "The frog hopping and the bunny dancing",
+        "p7": "The duck waddling and the mouse spinning",
+        "p8": "Alice twirling and the animals clapping",
+        "p9": "Alice waving goodbye to the animals at night"
+      },
+      "end": "The End"
+    }
+  }
+}

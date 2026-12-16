@@ -1,0 +1,79 @@
+{
+  "id": "princesa-clara-e-os-patinhos",
+  "defaultLanguage": "pt-BR",
+  "ageRating": { "min": 2 },
+  "cover": "assets/capa.svg",
+  "pages": [
+    { "id": "p1", "image": "assets/pagina-1.svg" },
+    { "id": "p2", "image": "assets/pagina-2.svg" },
+    { "id": "p3", "image": "assets/pagina-3.svg" },
+    { "id": "p4", "image": "assets/pagina-4.svg" },
+    { "id": "p5", "image": "assets/pagina-5.svg" },
+    { "id": "p6", "image": "assets/pagina-6.svg" },
+    { "id": "p7", "image": "assets/pagina-7.svg" },
+    { "id": "p8", "image": "assets/pagina-8.svg" },
+    { "id": "p9", "image": "assets/pagina-9.svg" }
+  ],
+  "translations": {
+    "pt-BR": {
+      "languageName": "Português",
+      "title": "A Princesa Clara e os Patinhos",
+      "author": "Sleepy Tales",
+      "summary": "A Clara conta os patinhos do lago todo dia: um, dois, três, quatro, cinco. Mas hoje está faltando um!",
+      "coverAlt": "A Princesa Clara com a pata e os patinhos no lago",
+      "pages": {
+        "p1": "Em volta do castelo da Princesa Clara tinha um laguinho de água azul. Lá morava a Dona Pata com seus cinco patinhos.",
+        "p2": "Toda manhã, Clara ia dar bom dia: “Bom dia, Dona Pata! Bom dia, patinhos!” E eles respondiam: “Quá, quá, quá!”",
+        "p3": "Clara contava os patinhos: um, dois, três, quatro, cinco. Todos ali!",
+        "p4": "Mas um dia ela contou: um, dois, três, quatro... “Ué! Está faltando um patinho!”",
+        "p5": "A Dona Pata ficou preocupada: “Quá! Quá!” E Clara disse: “Não se preocupe, Dona Pata. Eu vou procurar!”",
+        "p6": "Clara procurou atrás das flores. Não estava lá. Procurou embaixo da ponte. Também não estava.",
+        "p7": "Então ela ouviu um “piu, piu” bem fininho... Vinha de dentro de um balde! O patinho tinha caído lá dentro e não conseguia sair.",
+        "p8": "Clara pegou o patinho com muito cuidado e levou de volta para o lago. Splash! Ele nadou direto para a mamãe.",
+        "p9": "Clara contou de novo: um, dois, três, quatro, cinco! “Todos aqui!” E os patinhos fizeram uma festa: “Quá, quá, quá!”"
+      },
+      "imageAlts": {
+        "p1": "O castelo com um lago e patinhos",
+        "p2": "Clara dando bom dia aos patinhos",
+        "p3": "Cinco patinhos contados",
+        "p4": "Só quatro patinhos no lago",
+        "p5": "Clara conversando com a Dona Pata",
+        "p6": "Clara procurando perto das flores e da ponte",
+        "p7": "Um patinho dentro de um balde",
+        "p8": "O patinho nadando de volta para a mamãe",
+        "p9": "Todos os patinhos juntos e a Clara feliz"
+      },
+      "end": "Fim"
+    },
+    "en": {
+      "languageName": "English",
+      "title": "Princess Clara and the Ducklings",
+      "author": "Sleepy Tales",
+      "summary": "Every day, Clara counts the ducklings in the pond: one, two, three, four, five. But today one is missing!",
+      "coverAlt": "Princess Clara with the mother duck and ducklings in the pond",
+      "pages": {
+        "p1": "Around Princess Clara's castle there was a little pond of blue water. Mrs. Duck lived there with her five ducklings.",
+        "p2": "Every morning, Clara went to say good morning: “Good morning, Mrs. Duck! Good morning, ducklings!” And they answered: “Quack, quack, quack!”",
+        "p3": "Clara counted the ducklings: one, two, three, four, five. All there!",
+        "p4": "But one day she counted: one, two, three, four... “Oh no! One duckling is missing!”",
+        "p5": "Mrs. Duck was worried: “Quack! Quack!” And Clara said: “Don't worry, Mrs. Duck. I'll go and look!”",
+        "p6": "Clara looked behind the flowers. It wasn't there. She looked under the bridge. It wasn't there either.",
+        "p7": "Then she heard a tiny little “peep, peep”... It was coming from inside a bucket! The duckling had fallen in and couldn't get out.",
+        "p8": "Clara picked up the duckling very carefully and took it back to the pond. Splash! It swam straight to its mommy.",
+        "p9": "Clara counted again: one, two, three, four, five! “Everyone's here!” And the ducklings had a party: “Quack, quack, quack!”"
+      },
+      "imageAlts": {
+        "p1": "The castle with a pond and ducklings",
+        "p2": "Clara saying good morning to the ducklings",
+        "p3": "Five ducklings, counted",
+        "p4": "Only four ducklings in the pond",
+        "p5": "Clara talking to Mrs. Duck",
+        "p6": "Clara looking by the flowers and the bridge",
+        "p7": "A duckling inside a bucket",
+        "p8": "The duckling swimming back to its mommy",
+        "p9": "All the ducklings together and Clara, happy"
+      },
+      "end": "The End"
+    }
+  }
+}

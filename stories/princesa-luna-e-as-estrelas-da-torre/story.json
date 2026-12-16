@@ -1,0 +1,79 @@
+{
+  "id": "princesa-luna-e-as-estrelas-da-torre",
+  "defaultLanguage": "pt-BR",
+  "ageRating": { "min": 2 },
+  "cover": "assets/capa.svg",
+  "pages": [
+    { "id": "p1", "image": "assets/pagina-1.svg" },
+    { "id": "p2", "image": "assets/pagina-2.svg" },
+    { "id": "p3", "image": "assets/pagina-3.svg" },
+    { "id": "p4", "image": "assets/pagina-4.svg" },
+    { "id": "p5", "image": "assets/pagina-5.svg" },
+    { "id": "p6", "image": "assets/pagina-6.svg" },
+    { "id": "p7", "image": "assets/pagina-7.svg" },
+    { "id": "p8", "image": "assets/pagina-8.svg" },
+    { "id": "p9", "image": "assets/pagina-9.svg" }
+  ],
+  "translations": {
+    "pt-BR": {
+      "languageName": "Português",
+      "title": "A Princesa Luna e as Estrelas da Torre",
+      "author": "Sleepy Tales",
+      "summary": "Antes de dormir, a Luna olha pela janela da torre e conta as estrelas: uma, duas, três... Uma história para a hora de dormir.",
+      "coverAlt": "O castelo à noite com estrelas sorridentes",
+      "pages": {
+        "p1": "A Princesa Luna morava no quarto mais alto da torre do castelo. Lá de cima, dava para ver o reino inteirinho.",
+        "p2": "Quando o sol foi dormir, o céu ficou azul-escuro. “Está na hora de dormir, Luna”, disse a Rainha, com um beijinho.",
+        "p3": "Mas a Luna ainda não estava com sono. Ela foi até a janela e olhou para o céu.",
+        "p4": "“Uma estrela!”, contou Luna. A estrela piscou para ela: pisca, pisca.",
+        "p5": "“Duas, três estrelas!” Elas brilhavam bem pertinho da lua.",
+        "p6": "“Quatro, cinco estrelas!” Agora o céu estava cheio de luzinhas.",
+        "p7": "Luna bocejou: “Aaaah...” E disse boa noite para tudo: “Boa noite, lua. Boa noite, estrelas. Boa noite, castelo.”",
+        "p8": "Lá fora, uma coruja na árvore respondeu: “Uuu, uuu! Boa noite, princesa.”",
+        "p9": "Luna deitou na sua cama quentinha, fechou os olhos devagar... e sonhou com estrelas. Boa noite, Luna. Boa noite, você também."
+      },
+      "imageAlts": {
+        "p1": "O castelo com uma torre alta ao entardecer",
+        "p2": "A Rainha dando um beijo de boa noite na Luna",
+        "p3": "Luna olhando pela janela da torre",
+        "p4": "Uma estrela na janela",
+        "p5": "Três estrelas na janela",
+        "p6": "Cinco estrelas na janela",
+        "p7": "Luna bocejando na janela",
+        "p8": "Uma coruja na árvore à noite",
+        "p9": "Luna dormindo na cama"
+      },
+      "end": "Fim"
+    },
+    "en": {
+      "languageName": "English",
+      "title": "Princess Luna and the Tower Stars",
+      "author": "Sleepy Tales",
+      "summary": "Before bed, Luna looks out of the tower window and counts the stars: one, two, three... A bedtime story.",
+      "coverAlt": "The castle at night with smiling stars",
+      "pages": {
+        "p1": "Princess Luna lived in the very highest room of the castle tower. From up there, she could see the whole kingdom.",
+        "p2": "When the sun went to sleep, the sky turned dark blue. “It's time for bed, Luna,” said the Queen, with a little kiss.",
+        "p3": "But Luna wasn't sleepy yet. She went to the window and looked up at the sky.",
+        "p4": "“One star!” counted Luna. The star twinkled at her: twinkle, twinkle.",
+        "p5": "“Two, three stars!” They were shining right next to the moon.",
+        "p6": "“Four, five stars!” Now the sky was full of tiny lights.",
+        "p7": "Luna yawned: “Aaaah...” And she said good night to everything: “Good night, moon. Good night, stars. Good night, castle.”",
+        "p8": "Outside, an owl in a tree answered: “Hoo, hoo! Good night, princess.”",
+        "p9": "Luna lay down in her cozy bed, slowly closed her eyes... and dreamed of stars. Good night, Luna. Good night to you too."
+      },
+      "imageAlts": {
+        "p1": "The castle with a tall tower at sunset",
+        "p2": "The Queen giving Luna a good night kiss",
+        "p3": "Luna looking out of the tower window",
+        "p4": "One star in the window",
+        "p5": "Three stars in the window",
+        "p6": "Five stars in the window",
+        "p7": "Luna yawning at the window",
+        "p8": "An owl in a tree at night",
+        "p9": "Luna asleep in her bed"
+      },
+      "end": "The End"
+    }
+  }
+}

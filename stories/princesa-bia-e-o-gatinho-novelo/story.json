@@ -1,0 +1,79 @@
+{
+  "id": "princesa-bia-e-o-gatinho-novelo",
+  "defaultLanguage": "pt-BR",
+  "ageRating": { "min": 2 },
+  "cover": "assets/capa.svg",
+  "pages": [
+    { "id": "p1", "image": "assets/pagina-1.svg" },
+    { "id": "p2", "image": "assets/pagina-2.svg" },
+    { "id": "p3", "image": "assets/pagina-3.svg" },
+    { "id": "p4", "image": "assets/pagina-4.svg" },
+    { "id": "p5", "image": "assets/pagina-5.svg" },
+    { "id": "p6", "image": "assets/pagina-6.svg" },
+    { "id": "p7", "image": "assets/pagina-7.svg" },
+    { "id": "p8", "image": "assets/pagina-8.svg" },
+    { "id": "p9", "image": "assets/pagina-9.svg" }
+  ],
+  "translations": {
+    "pt-BR": {
+      "languageName": "Português",
+      "title": "A Princesa Bia e o Gatinho Novelo",
+      "author": "Sleepy Tales",
+      "summary": "O gatinho da Bia sumiu! Vamos procurar com ela pela cozinha, pela torre e pelo jardim do castelo?",
+      "coverAlt": "A Princesa Bia com seu gatinho laranja",
+      "pages": {
+        "p1": "A Princesa Bia tinha um gatinho chamado Novelo. Novelo era laranja, peludo e adorava brincar. “Miau!”",
+        "p2": "Um dia, Bia procurou e procurou, mas não achou o Novelo em lugar nenhum. “Novelo, cadê você?”",
+        "p3": "Bia foi até a cozinha do castelo. Lá tinha panelas, pães e uma torta cheirosa. “Novelo, você está aqui?” Mas só tinha um ratinho comendo queijo. Nhac, nhac!",
+        "p4": "Bia subiu a escada da torre: um degrau, dois degraus, três degraus... “Novelo, você está aqui?” Mas só tinha uma coruja dormindo. “Uuu, uuu.”",
+        "p5": "Bia foi ao jardim. Lá tinha flores, borboletas e um laguinho. “Novelo, você está aqui?” Mas só tinha um sapo pulando. “Croac!”",
+        "p6": "Bia ficou um pouquinho triste e voltou para o quarto. “Onde será que o Novelo foi?”",
+        "p7": "De repente, ela ouviu um barulhinho bem baixinho... “Miau!” Vinha de dentro da cama!",
+        "p8": "Bia levantou o cobertor e... lá estava o Novelo, enroladinho, dormindo quentinho!",
+        "p9": "“Achei você!”, disse Bia, dando um abraço bem gostoso. Novelo ronronou: “Rrrrr...” E os dois tiraram uma soneca juntinhos. Boa noite, Bia. Boa noite, Novelo."
+      },
+      "imageAlts": {
+        "p1": "Bia e o gatinho Novelo no castelo",
+        "p2": "Bia procurando o gatinho",
+        "p3": "Bia na cozinha com um ratinho",
+        "p4": "Bia na torre com uma coruja dormindo",
+        "p5": "Bia no jardim com um sapo",
+        "p6": "Bia triste no quarto",
+        "p7": "Um volume debaixo do cobertor",
+        "p8": "O gatinho dormindo na cama",
+        "p9": "Bia e o gatinho dormindo juntos"
+      },
+      "end": "Fim"
+    },
+    "en": {
+      "languageName": "English",
+      "title": "Princess Bia and Fluffy the Kitten",
+      "author": "Sleepy Tales",
+      "summary": "Bia's kitten is missing! Let's look with her in the kitchen, the tower and the castle garden!",
+      "coverAlt": "Princess Bia with her orange kitten",
+      "pages": {
+        "p1": "Princess Bia had a kitten called Fluffy. Fluffy was orange and furry, and he loved to play. “Meow!”",
+        "p2": "One day, Bia looked and looked, but she couldn't find Fluffy anywhere. “Fluffy, where are you?”",
+        "p3": "Bia went to the castle kitchen. There were pots, bread and a yummy-smelling pie. “Fluffy, are you here?” But there was only a little mouse eating cheese. Munch, munch!",
+        "p4": "Bia climbed the tower stairs: one step, two steps, three steps... “Fluffy, are you here?” But there was only an owl, fast asleep. “Hoo, hoo.”",
+        "p5": "Bia went to the garden. There were flowers, butterflies and a little pond. “Fluffy, are you here?” But there was only a frog hopping around. “Ribbit!”",
+        "p6": "Bia felt a little sad and went back to her room. “Where could Fluffy be?”",
+        "p7": "Suddenly, she heard a tiny little sound... “Meow!” It was coming from inside the bed!",
+        "p8": "Bia lifted the blanket and... there was Fluffy, all curled up, sleeping nice and warm!",
+        "p9": "“I found you!” said Bia, giving him a big cozy hug. Fluffy purred: “Purrrr...” And the two of them took a nap together. Good night, Bia. Good night, Fluffy."
+      },
+      "imageAlts": {
+        "p1": "Bia and Fluffy the kitten in the castle",
+        "p2": "Bia looking for her kitten",
+        "p3": "Bia in the kitchen with a little mouse",
+        "p4": "Bia in the tower with a sleeping owl",
+        "p5": "Bia in the garden with a frog",
+        "p6": "Bia, a little sad, in her room",
+        "p7": "A lump under the blanket",
+        "p8": "The kitten sleeping on the bed",
+        "p9": "Bia and the kitten sleeping together"
+      },
+      "end": "The End"
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "id": "princesa-nina-e-as-cores-do-reino",
+  "defaultLanguage": "pt-BR",
+  "ageRating": { "min": 2 },
+  "cover": "assets/capa.svg",
+  "pages": [
+    { "id": "p1", "image": "assets/pagina-1.svg" },
+    { "id": "p2", "image": "assets/pagina-2.svg" },
+    { "id": "p3", "image": "assets/pagina-3.svg" },
+    { "id": "p4", "image": "assets/pagina-4.svg" },
+    { "id": "p5", "image": "assets/pagina-5.svg" },
+    { "id": "p6", "image": "assets/pagina-6.svg" },
+    { "id": "p7", "image": "assets/pagina-7.svg" },
+    { "id": "p8", "image": "assets/pagina-8.svg" },
+    { "id": "p9", "image": "assets/pagina-9.svg" }
+  ],
+  "translations": {
+    "pt-BR": {
+      "languageName": "Português",
+      "title": "A Princesa Nina e as Cores do Reino",
+      "author": "Sleepy Tales",
+      "summary": "Depois da chuva, o céu ficou cinza. A Nina sai para procurar as cores: vermelho, laranja, amarelo, verde, azul e roxo!",
+      "coverAlt": "A Princesa Nina embaixo de um arco-íris",
+      "pages": {
+        "p1": "No Reino das Flores morava a Princesa Nina. Nina adorava cores! Toda manhã ela olhava pela janela do castelo e dizia: “Que dia colorido!”",
+        "p2": "Mas um dia, depois de muita chuva, o céu ficou todo cinza. “Ué! Cadê as cores?”, perguntou Nina.",
+        "p3": "Nina calçou as botas e saiu para procurar. Ploc, ploc, ploc, pulando nas poças de água.",
+        "p4": "Debaixo de uma árvore, ela achou uma maçã. “Vermelho!”, disse Nina. “Que maçã vermelhinha!”",
+        "p5": "No laguinho, ela viu um peixinho e um patinho. “Laranja!”, disse Nina, apontando o peixinho. “Amarelo!”, disse, apontando o patinho.",
+        "p6": "No jardim, um sapinho pulou: “Verde!” E um passarinho cantou no galho: “Azul!” As cores estavam voltando!",
+        "p7": "E bem pertinho do castelo, uma florzinha abriu as pétalas. “Roxo!”, disse Nina, toda contente.",
+        "p8": "Então o sol apareceu, e no céu surgiu um arco-íris enorme! “Vermelho, laranja, amarelo, verde, azul e roxo!”, cantou Nina.",
+        "p9": "Nina deu uma risada gostosa: “As cores estavam aqui o tempo todo! Só estavam esperando a chuva passar.” E o reino ficou colorido de novo."
+      },
+      "imageAlts": {
+        "p1": "A Princesa Nina feliz em frente ao castelo",
+        "p2": "Céu cinza e chuvoso sobre o castelo",
+        "p3": "Nina pulando nas poças",
+        "p4": "Nina segurando uma maçã vermelha",
+        "p5": "Um peixinho laranja e um patinho amarelo no lago",
+        "p6": "Um sapo verde e um passarinho azul",
+        "p7": "Uma flor roxa perto do castelo",
+        "p8": "Um arco-íris enorme e a Nina feliz",
+        "p9": "Nina feliz no reino colorido"
+      },
+      "end": "Fim"
+    },
+    "en": {
+      "languageName": "English",
+      "title": "Princess Nina and the Colors of the Kingdom",
+      "author": "Sleepy Tales",
+      "summary": "After the rain, the sky turned gray. Nina goes out to find the colors: red, orange, yellow, green, blue and purple!",
+      "coverAlt": "Princess Nina under a rainbow",
+      "pages": {
+        "p1": "In the Kingdom of Flowers lived Princess Nina. Nina loved colors! Every morning she looked out of the castle window and said: “What a colorful day!”",
+        "p2": "But one day, after lots of rain, the sky turned all gray. “Huh! Where did the colors go?” asked Nina.",
+        "p3": "Nina put on her boots and went out to look. Splish, splash, splosh, jumping in the puddles.",
+        "p4": "Under a tree, she found an apple. “Red!” said Nina. “What a bright red apple!”",
+        "p5": "In the little pond, she saw a fish and a duckling. “Orange!” said Nina, pointing at the fish. “Yellow!” she said, pointing at the duckling.",
+        "p6": "In the garden, a little frog hopped: “Green!” And a bird sang on a branch: “Blue!” The colors were coming back!",
+        "p7": "And right next to the castle, a little flower opened its petals. “Purple!” said Nina, very happy.",
+        "p8": "Then the sun came out, and a giant rainbow appeared in the sky! “Red, orange, yellow, green, blue and purple!” sang Nina.",
+        "p9": "Nina laughed a happy laugh: “The colors were here all along! They were just waiting for the rain to stop.” And the kingdom was colorful again."
+      },
+      "imageAlts": {
+        "p1": "Princess Nina, happy, in front of the castle",
+        "p2": "A gray, rainy sky over the castle",
+        "p3": "Nina jumping in puddles",
+        "p4": "Nina holding a red apple",
+        "p5": "An orange fish and a yellow duckling in the pond",
+        "p6": "A green frog and a blue bird",
+        "p7": "A purple flower near the castle",
+        "p8": "A giant rainbow and Nina, happy",
+        "p9": "Nina, happy, in the colorful kingdom"
+      },
+      "end": "The End"
+    }
+  }
+}

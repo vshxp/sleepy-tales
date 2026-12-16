@@ -1,0 +1,84 @@
+{
+  "id": "cavaleira-sofia-e-o-ponei-pipoca",
+  "defaultLanguage": "pt-BR",
+  "ageRating": { "min": 2 },
+  "cover": "assets/capa.svg",
+  "pages": [
+    { "id": "p1", "image": "assets/pagina-1.svg" },
+    { "id": "p2", "image": "assets/pagina-2.svg" },
+    { "id": "p3", "image": "assets/pagina-3.svg" },
+    { "id": "p4", "image": "assets/pagina-4.svg" },
+    { "id": "p5", "image": "assets/pagina-5.svg" },
+    { "id": "p6", "image": "assets/pagina-6.svg" },
+    { "id": "p7", "image": "assets/pagina-7.svg" },
+    { "id": "p8", "image": "assets/pagina-8.svg" },
+    { "id": "p9", "image": "assets/pagina-9.svg" },
+    { "id": "p10", "image": "assets/pagina-10.svg" }
+  ],
+  "translations": {
+    "pt-BR": {
+      "languageName": "Português",
+      "title": "A Cavaleira Sofia e o Pônei Pipoca",
+      "author": "Sleepy Tales",
+      "summary": "Sofia é uma menina corajosa e cavaleira do castelo. Com o pônei Pipoca, ela sai numa aventura para achar um carneirinho perdido.",
+      "coverAlt": "A cavaleira Sofia montada no pônei Pipoca",
+      "pages": {
+        "p1": "No castelo das três torres morava Sofia, uma menina muito corajosa. Sofia era cavaleira! Ela tinha um escudo, uma capa vermelha e um pônei chamado Pipoca.",
+        "p2": "Pipoca era branquinho, com manchinhas marrons, e fazia “Iiirrrí!” quando estava feliz.",
+        "p3": "Um dia, uma ovelha chegou chorando no portão do castelo: “Béé! Béé! Meu carneirinho sumiu!”",
+        "p4": "“Deixa comigo!”, disse Sofia. Ela subiu no Pipoca e lá foram eles: pocotó, pocotó, pocotó!",
+        "p5": "Eles atravessaram a ponte de madeira: toc, toc, toc. Lá embaixo, o rio fazia: chuá, chuá.",
+        "p6": "Eles passaram pela floresta, com árvores bem altas. O vento fazia: fiu, fiu. “Carneirinho! Cadê você?”, chamou Sofia.",
+        "p7": "Lá em cima de uma pedra, bem pequenininho, estava o carneirinho. “Bééé!” Ele tinha subido, mas não sabia descer.",
+        "p8": "Sofia abriu os braços com cuidado. “Pode pular, eu seguro você!” E o carneirinho pulou: hop! Direto no colo dela.",
+        "p9": "Pocotó, pocotó... Sofia e Pipoca levaram o carneirinho de volta. A mamãe ovelha ficou tão feliz! “Bééé! Obrigada, cavaleira Sofia!”",
+        "p10": "Naquela noite, Sofia fez carinho no Pipoca e disse: “Hoje nós fomos muito corajosos.” E Pipoca respondeu baixinho: “Iiirrrí...” Boa noite, cavaleira!"
+      },
+      "imageAlts": {
+        "p1": "A cavaleira Sofia e o pônei em frente ao castelo",
+        "p2": "O pônei Pipoca",
+        "p3": "Uma ovelha triste no portão do castelo",
+        "p4": "Sofia galopando no pônei",
+        "p5": "Sofia atravessando a ponte sobre o rio",
+        "p6": "Sofia na floresta",
+        "p7": "O carneirinho em cima de uma pedra",
+        "p8": "Sofia segurando o carneirinho",
+        "p9": "A ovelha e o carneirinho juntos de novo",
+        "p10": "Sofia e o pônei à noite"
+      },
+      "end": "Fim"
+    },
+    "en": {
+      "languageName": "English",
+      "title": "Sofia the Knight and Popcorn the Pony",
+      "author": "Sleepy Tales",
+      "summary": "Sofia is a brave girl and a knight of the castle. With Popcorn the pony, she sets off on an adventure to find a lost little lamb.",
+      "coverAlt": "Sofia the knight riding Popcorn the pony",
+      "pages": {
+        "p1": "In the castle with three towers lived Sofia, a very brave girl. Sofia was a knight! She had a shield, a red cape and a pony called Popcorn.",
+        "p2": "Popcorn was white with little brown spots, and he went “Neeeigh!” when he was happy.",
+        "p3": "One day, a sheep came crying to the castle gate: “Baa! Baa! My little lamb is lost!”",
+        "p4": "“Leave it to me!” said Sofia. She climbed onto Popcorn and off they went: clip-clop, clip-clop, clip-clop!",
+        "p5": "They crossed the wooden bridge: knock, knock, knock. Down below, the river went: swish, swoosh.",
+        "p6": "They rode through the forest, with very tall trees. The wind went: whoo, whoo. “Little lamb! Where are you?” called Sofia.",
+        "p7": "High up on a rock, tiny as could be, was the little lamb. “Baa!” He had climbed up, but he didn't know how to get down.",
+        "p8": "Sofia carefully held out her arms. “You can jump, I'll catch you!” And the little lamb jumped: hop! Right into her arms.",
+        "p9": "Clip-clop, clip-clop... Sofia and Popcorn brought the little lamb back home. Mommy sheep was so happy! “Baa! Thank you, Sofia the knight!”",
+        "p10": "That night, Sofia petted Popcorn and said: “We were very brave today.” And Popcorn answered softly: “Neeeigh...” Good night, brave knight!"
+      },
+      "imageAlts": {
+        "p1": "Sofia the knight and the pony in front of the castle",
+        "p2": "Popcorn the pony",
+        "p3": "A sad sheep at the castle gate",
+        "p4": "Sofia galloping on the pony",
+        "p5": "Sofia crossing the bridge over the river",
+        "p6": "Sofia in the forest",
+        "p7": "The little lamb on top of a rock",
+        "p8": "Sofia catching the little lamb",
+        "p9": "The sheep and the little lamb together again",
+        "p10": "Sofia and the pony at night"
+      },
+      "end": "The End"
+    }
+  }
+}

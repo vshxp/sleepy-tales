@@ -1,0 +1,79 @@
+{
+  "id": "princesa-zoe-e-a-sementinha-magica",
+  "defaultLanguage": "pt-BR",
+  "ageRating": { "min": 2 },
+  "cover": "assets/capa.svg",
+  "pages": [
+    { "id": "p1", "image": "assets/pagina-1.svg" },
+    { "id": "p2", "image": "assets/pagina-2.svg" },
+    { "id": "p3", "image": "assets/pagina-3.svg" },
+    { "id": "p4", "image": "assets/pagina-4.svg" },
+    { "id": "p5", "image": "assets/pagina-5.svg" },
+    { "id": "p6", "image": "assets/pagina-6.svg" },
+    { "id": "p7", "image": "assets/pagina-7.svg" },
+    { "id": "p8", "image": "assets/pagina-8.svg" },
+    { "id": "p9", "image": "assets/pagina-9.svg" }
+  ],
+  "translations": {
+    "pt-BR": {
+      "languageName": "Português",
+      "title": "A Princesa Zoe e a Sementinha Mágica",
+      "author": "Sleepy Tales",
+      "summary": "A Zoe planta uma sementinha e cuida dela todo dia. Ela cresce, cresce, cresce... até virar a maior flor do reino!",
+      "coverAlt": "A Princesa Zoe e uma flor gigante colorida",
+      "pages": {
+        "p1": "A Princesa Zoe adorava o jardim do castelo. Lá tinha flores, borboletas e minhoquinhas que faziam cócegas.",
+        "p2": "Um dia, um passarinho deixou cair uma sementinha bem na mão da Zoe. “Piu! É uma semente mágica!”",
+        "p3": "Zoe fez um buraquinho na terra e plantou a semente. “Cresça, sementinha!”",
+        "p4": "Todo dia, Zoe regava a sementinha: chuá, chuá. E o sol esquentava a terra, bem quentinho.",
+        "p5": "Uma manhã, apareceu um brotinho verde! Ele era pequenininho, do tamanho de um dedinho.",
+        "p6": "O brotinho cresceu, cresceu... até ficar do tamanho da Zoe!",
+        "p7": "E cresceu mais ainda! Ficou mais alta que o muro, mais alta que a torre do castelo...",
+        "p8": "Lá em cima, abriu uma flor gigante, de todas as cores! E de dentro da flor saíram muitas borboletas brilhantes.",
+        "p9": "Agora, todo mundo do reino vem visitar a flor da Zoe. E a Zoe sempre diz: “Tudo começa com uma sementinha... e muito carinho.”"
+      },
+      "imageAlts": {
+        "p1": "Zoe no jardim do castelo com borboletas",
+        "p2": "Um passarinho dando uma semente para a Zoe",
+        "p3": "Zoe plantando a semente",
+        "p4": "Zoe regando a terra com o sol brilhando",
+        "p5": "Um brotinho verde nascendo",
+        "p6": "A planta do tamanho da Zoe",
+        "p7": "A planta mais alta que o castelo",
+        "p8": "Uma flor gigante colorida com borboletas",
+        "p9": "Zoe feliz ao lado da flor gigante"
+      },
+      "end": "Fim"
+    },
+    "en": {
+      "languageName": "English",
+      "title": "Princess Zoe and the Magic Seed",
+      "author": "Sleepy Tales",
+      "summary": "Zoe plants a little seed and takes care of it every day. It grows, and grows, and grows... into the biggest flower in the kingdom!",
+      "coverAlt": "Princess Zoe and a giant colorful flower",
+      "pages": {
+        "p1": "Princess Zoe loved the castle garden. There were flowers, butterflies and little worms that tickled.",
+        "p2": "One day, a little bird dropped a tiny seed right into Zoe's hand. “Tweet! It's a magic seed!”",
+        "p3": "Zoe made a little hole in the ground and planted the seed. “Grow, little seed!”",
+        "p4": "Every day, Zoe watered the little seed: splish, splash. And the sun warmed up the ground, nice and cozy.",
+        "p5": "One morning, a little green sprout popped up! It was teeny tiny, as small as a little finger.",
+        "p6": "The sprout grew and grew... until it was as tall as Zoe!",
+        "p7": "And it grew even more! Taller than the wall, taller than the castle tower...",
+        "p8": "At the very top, a giant flower opened up, with every color there is! And lots of shiny butterflies flew out of it.",
+        "p9": "Now everyone in the kingdom comes to visit Zoe's flower. And Zoe always says: “Everything starts with a tiny seed... and lots of love.”"
+      },
+      "imageAlts": {
+        "p1": "Zoe in the castle garden with butterflies",
+        "p2": "A bird giving Zoe a seed",
+        "p3": "Zoe planting the seed",
+        "p4": "Zoe watering the ground with the sun shining",
+        "p5": "A little green sprout coming up",
+        "p6": "The plant as tall as Zoe",
+        "p7": "The plant taller than the castle",
+        "p8": "A giant colorful flower with butterflies",
+        "p9": "Zoe, happy, next to the giant flower"
+      },
+      "end": "The End"
+    }
+  }
+}

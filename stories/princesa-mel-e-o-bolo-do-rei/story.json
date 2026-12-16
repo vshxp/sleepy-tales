@@ -1,0 +1,79 @@
+{
+  "id": "princesa-mel-e-o-bolo-do-rei",
+  "defaultLanguage": "pt-BR",
+  "ageRating": { "min": 2 },
+  "cover": "assets/capa.svg",
+  "pages": [
+    { "id": "p1", "image": "assets/pagina-1.svg" },
+    { "id": "p2", "image": "assets/pagina-2.svg" },
+    { "id": "p3", "image": "assets/pagina-3.svg" },
+    { "id": "p4", "image": "assets/pagina-4.svg" },
+    { "id": "p5", "image": "assets/pagina-5.svg" },
+    { "id": "p6", "image": "assets/pagina-6.svg" },
+    { "id": "p7", "image": "assets/pagina-7.svg" },
+    { "id": "p8", "image": "assets/pagina-8.svg" },
+    { "id": "p9", "image": "assets/pagina-9.svg" }
+  ],
+  "translations": {
+    "pt-BR": {
+      "languageName": "Português",
+      "title": "A Princesa Mel e o Bolo do Rei",
+      "author": "Sleepy Tales",
+      "summary": "É aniversário do Rei! A Mel quer fazer um bolo e pede ajuda às galinhas, à vaca e ao jardim de morangos.",
+      "coverAlt": "A Princesa Mel e o Rei com um bolo de aniversário",
+      "pages": {
+        "p1": "Hoje é um dia muito especial no castelo: é aniversário do Rei, o papai da Princesa Mel!",
+        "p2": "“Eu vou fazer um bolo para o papai!”, disse Mel. Mas, para fazer um bolo, a gente precisa de muitas coisas...",
+        "p3": "Primeiro, ovos. Mel foi até o galinheiro. “Có, có, có!”, disseram as galinhas. E deram três ovos para a Mel: um, dois, três!",
+        "p4": "Depois, leite. Mel foi visitar a vaca Mimosa. “Muuu!” E a Mimosa deu um baldinho de leite fresquinho.",
+        "p5": "Por último, morangos! Mel achou morangos vermelhinhos no jardim. Um para o bolo, um para a boca... nham!",
+        "p6": "Na cozinha, Mel misturou tudo: mexe, mexe, mexe. A farinha voou para todo lado, e ela ficou toda branquinha! Ha, ha, ha!",
+        "p7": "O bolo foi para o forno. Que cheirinho bom! Quando ficou pronto, Mel colocou os morangos por cima e uma vela bem bonita.",
+        "p8": "À noite, todo mundo se reuniu no salão do castelo. Mel entrou com o bolo, e todos cantaram: “Parabéns pra você!”",
+        "p9": "O Rei soprou a vela: fuuu! E deu um abraço bem apertado na Mel. “Esse é o bolo mais gostoso do mundo inteiro!”"
+      },
+      "imageAlts": {
+        "p1": "A Princesa Mel animada em frente ao castelo",
+        "p2": "Mel na cozinha do castelo",
+        "p3": "Mel com uma cesta de ovos e as galinhas",
+        "p4": "Mel e a vaca Mimosa com um balde de leite",
+        "p5": "Mel colhendo morangos",
+        "p6": "Mel misturando a massa, com farinha voando",
+        "p7": "O bolo pronto com morangos e uma vela",
+        "p8": "Mel levando o bolo para o Rei",
+        "p9": "O Rei abraçando a Mel"
+      },
+      "end": "Fim"
+    },
+    "en": {
+      "languageName": "English",
+      "title": "Princess Mel and the King's Cake",
+      "author": "Sleepy Tales",
+      "summary": "It's the King's birthday! Mel wants to bake a cake, and she gets help from the hens, the cow and the strawberry garden.",
+      "coverAlt": "Princess Mel and the King with a birthday cake",
+      "pages": {
+        "p1": "Today is a very special day at the castle: it's the King's birthday, and the King is Princess Mel's daddy!",
+        "p2": "“I'm going to bake a cake for Daddy!” said Mel. But to bake a cake, you need lots of things...",
+        "p3": "First, eggs. Mel went to the hen house. “Cluck, cluck, cluck!” said the hens. And they gave Mel three eggs: one, two, three!",
+        "p4": "Next, milk. Mel went to visit Daisy the cow. “Moooo!” And Daisy gave her a little pail of fresh milk.",
+        "p5": "Last of all, strawberries! Mel found bright red strawberries in the garden. One for the cake, one for her mouth... yum!",
+        "p6": "In the kitchen, Mel mixed everything together: stir, stir, stir. The flour flew everywhere, and she was all covered in white! Ha, ha, ha!",
+        "p7": "The cake went into the oven. What a lovely smell! When it was ready, Mel put the strawberries on top and a pretty candle.",
+        "p8": "That evening, everyone gathered in the castle hall. Mel came in with the cake, and everybody sang: “Happy birthday to you!”",
+        "p9": "The King blew out the candle: whoosh! And he gave Mel a great big hug. “This is the yummiest cake in the whole wide world!”"
+      },
+      "imageAlts": {
+        "p1": "Princess Mel, excited, in front of the castle",
+        "p2": "Mel in the castle kitchen",
+        "p3": "Mel with a basket of eggs and the hens",
+        "p4": "Mel and Daisy the cow with a pail of milk",
+        "p5": "Mel picking strawberries",
+        "p6": "Mel mixing the batter, with flour flying",
+        "p7": "The finished cake with strawberries and a candle",
+        "p8": "Mel bringing the cake to the King",
+        "p9": "The King hugging Mel"
+      },
+      "end": "The End"
+    }
+  }
+}
