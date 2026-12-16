@@ -2,19 +2,32 @@
 // No story.json: "ageRating": { "min": 3 } ou "ageRating": { "min": 3, "max": 6 }
 import { t } from "./i18n.js";
 
-// Cor do selo por faixa etária (idade mínima).
-const BANDS = [
-  { upTo: 2, color: "#4caf7a" },   // bebês
-  { upTo: 5, color: "#2fa3c4" },   // pré-escola
-  { upTo: 8, color: "#5b6ee1" },   // primeiros anos de leitura
-  { upTo: Infinity, color: "#9b59c9" }
+// Faixas etárias: definem a cor do selo (pela idade mínima) e os filtros da página inicial.
+export const AGE_BANDS = [
+  { id: "0-2", min: 0, max: 2, color: "#4caf7a" },          // bebês
+  { id: "3-5", min: 3, max: 5, color: "#2fa3c4" },          // pré-escola
+  { id: "6-8", min: 6, max: 8, color: "#5b6ee1" },          // primeiros anos de leitura
+  { id: "9+", min: 9, max: Infinity, color: "#9b59c9" }
 ];
+
+/** A história serve para alguma idade dessa faixa? ("4+" entra em 3–5, 6–8 e 9+) */
+export function storyInBand(rating, band) {
+  if (!rating || typeof rating.min !== "number") return false;
+  const max = typeof rating.max === "number" ? rating.max : Infinity;
+  return rating.min <= band.max && max >= band.min;
+}
+
+/** Nome curto da faixa, ex.: "3–5 anos" ou "9+ anos". */
+export function bandLabel(band, lang) {
+  const value = band.max === Infinity ? `${band.min}+` : `${band.min}–${band.max}`;
+  return `${value} ${t(lang, "ageUnit")}`;
+}
 
 export function ageBadge(rating, lang, { size = "md" } = {}) {
   if (!rating || typeof rating.min !== "number") return "";
   const { min, max } = rating;
   const hasMax = typeof max === "number" && max > min;
-  const color = BANDS.find(b => min <= b.upTo).color;
+  const color = AGE_BANDS.find(b => min <= b.max).color;
   const value = hasMax ? `${min}–${max}` : `${min}+`;
   const label = ageLabel(rating, lang);
   return `

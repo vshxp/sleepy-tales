@@ -49,6 +49,12 @@ Cada história pode indicar a idade recomendada em `ageRating`, no `story.json`:
 
 O selo aparece no canto da capa (na página inicial e na história), com a frase completa abaixo do resumo, traduzido no idioma escolhido. A cor muda pela idade mínima: verde (0–2), azul-claro (3–5), azul (6–8) e roxo (9+). Sem `ageRating`, nenhum selo é exibido.
 
+### Filtro por idade
+
+A página inicial mostra botões para filtrar as histórias pelas mesmas faixas dos selos (0–2, 3–5, 6–8 e 9+ anos). Uma história aparece em todas as faixas que a sua idade recomendada alcança: "3–6" aparece em 3–5 e em 6–8; "4+" aparece em 3–5, 6–8 e 9+. Só aparecem os botões das faixas que têm pelo menos uma história.
+
+O filtro fica no link (`?age=3-5`), então dá para compartilhar a lista já filtrada. As faixas e cores ficam em `AGE_BANDS`, no arquivo `shared/age-badge.js`.
+
 ## Traduzir uma história
 
 1. Abra o `story.json` da história.
