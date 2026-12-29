@@ -2,6 +2,7 @@
 // startReader("story.json"). Todo o texto da história vem do JSON.
 import { t, pickLanguage, saveLanguage, renderLanguageSwitcher } from "./i18n.js";
 import { ageBadge, ageLabel } from "./age-badge.js";
+import { attachPageTurn } from "./page-turn.js";
 
 export async function startReader(storyUrl = "story.json") {
   const app = document.getElementById("app");
@@ -36,10 +37,25 @@ export async function startReader(storyUrl = "story.json") {
       ?? "";
   }
 
+  const clamp = i => Math.max(0, Math.min(total + 1, i));
+  let turnPage = null;
+
+  // Vira a página com animação; um salto maior (ex.: "Ler de novo") também anima uma folha.
   function go(index) {
-    state.index = Math.max(0, Math.min(total + 1, index));
+    index = clamp(index);
+    if (index === state.index) return;
+    if (!turnPage) return show(index);
+    jumpTo = index;
+    if (!turnPage(index > state.index ? 1 : -1)) jumpTo = null;  // já há uma folha virando
+  }
+  let jumpTo = null;
+
+  function show(index) {
+    state.index = index;
+    jumpTo = null;
     render();
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    const top = app.querySelector(".book").getBoundingClientRect().top;
+    if (top < 0) window.scrollTo({ top: window.scrollY + top - 12, behavior: "smooth" });
   }
 
   function setLanguage(lang) {
@@ -48,51 +64,63 @@ export async function startReader(storyUrl = "story.json") {
     render();
   }
 
-  function render() {
+  function pageHTML(index) {
     const s = tr();
     const ui = key => t(state.lang, key);
-    document.documentElement.lang = state.lang;
-    document.title = `${s.title} · Sleepy Tales`;
-
     let body;
-    if (state.index === 0) {
+    if (index === 0) {
       body = `
         <figure class="illustration cover-figure">
           <img src="${story.cover}" alt="${esc(s.coverAlt || s.title)}">
           ${ageBadge(story.ageRating, state.lang)}
         </figure>
         <h1 class="story-title">${esc(s.title)}</h1>
+        <span class="ornament" aria-hidden="true"></span>
         ${s.author ? `<p class="author">${ui("by")} ${esc(s.author)}</p>` : ""}
         ${s.summary ? `<p class="summary">${esc(s.summary)}</p>` : ""}
         ${story.ageRating ? `<p class="age-text">${ageLabel(story.ageRating, state.lang)}</p>` : ""}
         <div class="nav"><button class="btn primary" data-go="1">${ui("start")} →</button></div>`;
-    } else if (state.index > total) {
+    } else if (index > total) {
       body = `
-        <h1 class="story-title">${esc(s.end || ui("theEnd"))}</h1>
-        <p class="moon-end" aria-hidden="true">🌙</p>
+        <h1 class="the-end">${esc(s.end || ui("theEnd"))}</h1>
+        <span class="ornament" aria-hidden="true"></span>
         <div class="nav">
           <button class="btn" data-go="0">↺ ${ui("readAgain")}</button>
           <a class="btn primary" href="../../index.html?lang=${state.lang}">${ui("backHome")}</a>
         </div>`;
     } else {
-      const page = story.pages[state.index - 1];
+      const page = story.pages[index - 1];
       const alt = s.imageAlts?.[page.id] || "";
       body = `
         ${page.image ? `<figure class="illustration"><img src="${page.image}" alt="${esc(alt)}"></figure>` : ""}
         <p class="page-text">${esc(pageText(page.id)).replace(/\n/g, "<br>")}</p>
         <div class="nav">
-          <button class="btn" data-go="${state.index - 1}">← ${ui("previous")}</button>
-          <span class="page-count">${t(state.lang, "page", { current: state.index, total })}</span>
-          <button class="btn primary" data-go="${state.index + 1}">${ui("next")} →</button>
+          <button class="btn" data-go="${index - 1}">← ${ui("previous")}</button>
+          <span class="page-count">${t(state.lang, "page", { current: index, total })}</span>
+          <button class="btn primary" data-go="${index + 1}">${ui("next")} →</button>
         </div>`;
     }
+    return `<article class="page">${body}</article>`;
+  }
+
+  function bindButtons(root) {
+    root.querySelectorAll("[data-go]").forEach(el =>
+      el.addEventListener("click", () => go(Number(el.dataset.go)))
+    );
+  }
+
+  function render() {
+    const s = tr();
+    const ui = key => t(state.lang, key);
+    document.documentElement.lang = state.lang;
+    document.title = `${s.title} · Sleepy Tales`;
 
     app.innerHTML = `
       <header class="topbar">
-        <a class="home-link" href="../../index.html?lang=${state.lang}">☾ ${ui("backHome")}</a>
+        <a class="home-link" href="../../index.html?lang=${state.lang}">← ${ui("backHome")}</a>
         <div class="lang-switcher"></div>
       </header>
-      <article class="page">${body}</article>`;
+      <div class="book">${pageHTML(state.index)}</div>`;
 
     renderLanguageSwitcher(
       app.querySelector(".lang-switcher"),
@@ -101,23 +129,24 @@ export async function startReader(storyUrl = "story.json") {
       setLanguage
     );
 
-    app.querySelectorAll("[data-go]").forEach(el =>
-      el.addEventListener("click", () => go(Number(el.dataset.go)))
-    );
+    bindButtons(app);
+    const book = app.querySelector(".book");
+    turnPage = attachPageTurn(book, {
+      canTurn: dir => clamp(state.index + dir) !== state.index,
+      makePage: dir => {
+        const target = jumpTo ?? clamp(state.index + dir);
+        const tpl = document.createElement("template");
+        tpl.innerHTML = pageHTML(target).trim();
+        return tpl.content.firstElementChild;
+      },
+      onTurned: dir => show(jumpTo ?? clamp(state.index + dir))
+    });
   }
 
-  // Navegação pelo teclado (setas) e por gesto de deslizar.
+  // Setas do teclado. O gesto de arrastar fica em page-turn.js.
   document.addEventListener("keydown", e => {
     if (e.key === "ArrowRight") go(state.index + 1);
     if (e.key === "ArrowLeft") go(state.index - 1);
-  });
-  let touchX = null;
-  document.addEventListener("touchstart", e => { touchX = e.touches[0].clientX; }, { passive: true });
-  document.addEventListener("touchend", e => {
-    if (touchX === null) return;
-    const dx = e.changedTouches[0].clientX - touchX;
-    if (Math.abs(dx) > 60) go(state.index + (dx < 0 ? 1 : -1));
-    touchX = null;
   });
 
   saveLanguage(state.lang);

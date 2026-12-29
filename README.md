@@ -8,8 +8,11 @@ Histórias infantis publicadas com GitHub Pages, com troca de idioma por botão.
 index.html                  → página inicial (lista as histórias)
 shared/
   i18n.js                   → textos da interface (botões etc.) e escolha de idioma
-  age-badge.js              → selo de idade recomendada
+  age-badge.js              → selo de idade recomendada (lacre de cera)
   reader.js                 → leitor usado por todas as histórias
+  page-turn.js              → efeito de virar a página (arrastando com o dedo ou o mouse)
+  fonts/                    → fontes medievais (MedievalSharp, UnifrakturMaguntia, IM Fell English)
+  img/                      → ornamentos (cantoneiras e divisor)
   home.js                   → lógica da página inicial
   style.css                 → visual comum
 stories/
@@ -19,6 +22,14 @@ stories/
     story.json              → enredo e traduções
     assets/                 → imagens da história
 ```
+
+## Visual
+
+O site imita um livro antigo: papel envelhecido, molduras douradas, títulos em letra medieval e uma letra capitular gótica no começo de cada página.
+Para virar a página, é só arrastar a folha para o lado (no celular, com o dedo): ela dobra a partir do canto e acompanha o movimento.
+Os botões "Anterior"/"Próxima" e as setas do teclado viram a página com a mesma animação. Quem ativa "reduzir movimento" no aparelho troca de página sem animação.
+
+As ilustrações são SVG gerados por código; veja `tools/ilustracoes/`.
 
 ## Como funciona o `story.json`
 
