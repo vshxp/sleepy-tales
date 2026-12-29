@@ -4,10 +4,10 @@ import { t } from "./i18n.js";
 
 // Faixas etárias: definem a cor do selo (pela idade mínima) e os filtros da página inicial.
 export const AGE_BANDS = [
-  { id: "0-2", min: 0, max: 2, color: "#4caf7a" },          // bebês
-  { id: "3-5", min: 3, max: 5, color: "#2fa3c4" },          // pré-escola
-  { id: "6-8", min: 6, max: 8, color: "#5b6ee1" },          // primeiros anos de leitura
-  { id: "9+", min: 9, max: Infinity, color: "#9b59c9" }
+  { id: "0-2", min: 0, max: 2, color: "#3f7a4a" },          // bebês
+  { id: "3-5", min: 3, max: 5, color: "#2c6a86" },          // pré-escola
+  { id: "6-8", min: 6, max: 8, color: "#46509a" },          // primeiros anos de leitura
+  { id: "9+", min: 9, max: Infinity, color: "#7a1f2b" }
 ];
 
 /** A história serve para alguma idade dessa faixa? ("4+" entra em 3–5, 6–8 e 9+) */

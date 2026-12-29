@@ -71,11 +71,12 @@ function render() {
 
   app.innerHTML = `
     <header class="topbar">
-      <span class="home-link">☾ ${t(lang, "siteTitle")}</span>
+      <span class="home-link">${t(lang, "siteTitle")}</span>
       <div class="lang-switcher"></div>
     </header>
     <section class="hero">
       <h1>${t(lang, "siteTitle")}</h1>
+      <span class="ornament" aria-hidden="true"></span>
       <p>${t(lang, "siteSubtitle")}</p>
     </section>
     <h2 class="section-title">${t(lang, "chooseStory")}</h2>
