@@ -54,8 +54,7 @@ export async function startReader(storyUrl = "story.json") {
     state.index = index;
     jumpTo = null;
     render();
-    const top = app.querySelector(".book").getBoundingClientRect().top;
-    if (top < 0) window.scrollTo({ top: window.scrollY + top - 12, behavior: "smooth" });
+    if (app.querySelector(".book").getBoundingClientRect().top < 0) window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
   function setLanguage(lang) {

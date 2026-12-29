@@ -177,7 +177,7 @@ a.home-link:hover { color: var(--wine-dark); text-decoration: underline; text-un
   color: var(--wine);
 }
 .card-body p { margin: 0 0 10px; font-size: 1.02rem; color: var(--ink-soft); }
-.card-langs { font-style: italic; font-size: .9rem; color: var(--gold); }
+.card-langs { font-style: italic; font-size: .9rem; color: var(--ink-soft); }
 
 /* ---------- leitor ---------- */
 .book {
